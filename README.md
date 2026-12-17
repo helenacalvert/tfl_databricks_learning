@@ -18,3 +18,12 @@ The raw CSV files are stored in the following Databricks volume:
 /Volumes/workspace/tfl/raw/
 
 These files represent the raw source data for the project.
+
+##Data Issues
+
+In the journey data from 01/03/26 - 15/03/26, the following data features were explored:
+
+- 353765 rows
+- No columns had any null values
+- Journey IDs were unique
+- Date columns were formatted as: YYYY-MM-DD MM:HH, with the minimum date being 01/03/26, and the maximum date being 16/03/26.
